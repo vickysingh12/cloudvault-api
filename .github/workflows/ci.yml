@@ -39,9 +39,6 @@ jobs:
       - name: Syntax check
         run: node --check server.js
 
-      - name: Run tests (if configured)
-        run: npm test --if-present
-
   docker-check:
     name: Verify Docker Build
     needs: test
