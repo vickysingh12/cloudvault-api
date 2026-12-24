@@ -24,7 +24,7 @@ app.post("/api/upload-url", async (req, res) => {
   try {
     const { fileName, contentType } = req.body;
     if (!fileName || !contentType) {
-      return res.status(400).json({ error: "fileName and contentType are required" });
+      return res.status(400).json({ error: "fileName and contentType are req uired" });
     }
 
     const safeName = fileName.replace(/[^a-zA-Z0-9._-]/g, "_");
