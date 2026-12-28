@@ -7,7 +7,7 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 
 COPY server.js ./
-
+COPY cache.js ./
 USER node
 EXPOSE 4000
 
